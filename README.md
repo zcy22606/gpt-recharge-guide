@@ -73,7 +73,7 @@
 ## 五、Claude 和 Gemini
 
 - **Claude Pro**：官方价 $20/月，MAX 5x $100、MAX 20x $200。Claude 风控比 ChatGPT 严，充值对账号要求高（注册时间、KYC、当前没有订阅），也有一定概率不到账。建议先开 Pro。详见 [Claude Pro 和 MAX 怎么选](https://openmead.com/guides/claude-pro-max/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide)。
-- **Gemini**：活动代开最便宜但随时可能掉；个人稳定使用选正规充值的 Pro；要 Ultra 的看清质保，大多只保首次登录。详见 [Gemini Pro 和 Ultra 怎么选](https://openmead.com/guides/gemini-pro-ultra/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide)。
+- **Gemini**：活动代开最便宜但随时可能掉；个人稳定使用选正规充值的 Pro；要 Ultra 的看清质保，大多只保首次登录。详见 [Gemini Pro 和 Ultra 怎么选](https://openmead.com/guides/gemini-pro-ultra/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide)。地区报错、反重力（Antigravity）登录和额度问题，单独整理在 [Gemini 和 Antigravity 国内使用指南](https://github.com/zcy22606/gemini-antigravity-guide)。
 
 ## 常见问题
 
