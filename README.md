@@ -6,18 +6,18 @@
 >
 > **安全提示：** 任何情况下都不要把账号密码、邮箱验证码、API Key 交给第三方。
 
-本文更新于 2026-12-01。觉得有用的话点个 ⭐，有新变化会持续更新。
+本文更新于 2026-12-03。觉得有用的话点个 ⭐，有新变化会持续更新。
 
 ## 最近动态
 
 | 日期 | 变化 | 对订阅和充值的影响 | 来源 |
 | --- | --- | --- | --- |
+| 2026-12-01 | OpenAI 在美国逐步上线「在 ChatGPT 设置里直接买礼品卡」（网页版、桌面版），原来只能找 Best Buy 等美国零售商买 | 兑换仍要求人在美国、账号按美元计费；余额只能在网页版付订阅、续费和点数，不能付 App Store、Google Play 订阅和 API。国内用户不符合兑换条件，别为此买礼品卡 | [OpenAI 礼品卡说明](https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards) · [详细解读](https://openmead.com/guides/chatgpt-gift-cards/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-11-30 | 谷歌 Antigravity 按计划下线旧模型：Gemini 4 Argon、Gemini 3.8 Flash 只留企业版，Claude Sonnet/Opus 4.6、GPT-OSS-120b 移出模型表 | 免费和 Google AI Plus 只剩 Gemini 4 Hydrogen；想在 Antigravity 里用 Claude 要非试用的付费 Pro 或 Ultra，活动、试用版会员能用的模型更少 | [Antigravity 官方模型表](https://antigravity.google/docs/models) · [详细解读](https://openmead.com/guides/antigravity-nov-30-model-removal/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-11-26 | OpenAI 修正 GPT-6.2 上线时少算 Astra、Sol 用量的计费错误，同样用法 Astra 撞上限快 40%、Sol 快 25%（据 BleepingComputer 等报道） | 其他模型不变、之前少算的不补扣；Go、Plus、Pro、Business 各补一次存起来的额度重置，快用完时再点，注意过期时间 | [Thibault Sottiaux 的 X 帖子](https://x.com/thsottiaux/status/2125784147889393806) · [详细解读](https://openmead.com/guides/gpt-6-2-usage-billing-fix/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-11-24 | ChatGPT 的 Chat 和 Work 开始合并成一个界面、共用一份额度，先推给一小部分 Pro 用户，12 月扩大（据 TechCrunch 报道） | OpenAI 称少数重度用户可能更早撞上限；Instant 聊天不占额度；新额度够不够用要等 12 月推开后才知道，拿不准先按月续 | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) · [详细解读](https://openmead.com/guides/chatgpt-chat-work-merge/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-11-23 | ChatGPT 官方宣布 12 月 23 日起 GPT-5.6 Sol 从 Chat 下线，GPT-5.6 Sol 和 Terra 从 Work、Codex 下线 | 只为 GPT-5.6 订阅的先试 GPT-6.2 再决定续多久；Codex 里写死 GPT-5.6 的要提前换模型 | [ChatGPT 官方 X](https://x.com/ChatGPT/status/2124981905380569283) · [详细解读](https://openmead.com/guides/gpt-5-6-retirement/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-11-23 | 聊天优化版 GPT-6.2 进入 ChatGPT Chat 标签页，面向 Plus、Pro、Business、Enterprise 逐步推送 | Go 和免费版不在官方名单（据报道暂不可用）；想在日常聊天用新模型至少要 Plus，不必为它升 Pro | [OpenAI 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [详细解读](https://openmead.com/guides/gpt-6-2-chatgpt-chat/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
-| 2026-12（官方说「12 月起」） | Plus、Pro、Business 的额度在 ChatGPT 和 Codex 之间共用，按 token 计算 | 用高级模型聊天也会消耗写代码的额度；Instant 聊天不占额度；用完可以买额度继续用 | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) · [详细解读](https://openmead.com/guides/chatgpt-codex-shared-usage/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 
 ## 一、开通 ChatGPT Plus 的几种方式
 
