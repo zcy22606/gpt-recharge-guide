@@ -6,18 +6,18 @@
 >
 > **安全提示：** 任何情况下都不要把账号密码、邮箱验证码、API Key 交给第三方。
 
-本文更新于 2026-12-08。觉得有用的话点个 ⭐，有新变化会持续更新。
+本文更新于 2026-12-09。觉得有用的话点个 ⭐，有新变化会持续更新。
 
 ## 最近动态
 
 | 日期 | 变化 | 对订阅和充值的影响 | 来源 |
 | --- | --- | --- | --- |
+| 2026-12-08 | 谷歌发布图片模型 Nano Banana 3 和 Gemini 出图新界面，18 岁以上 Gemini 用户都能用（免费版也有），额度按订阅区分 | 一次出 10 张图（其他最多 4 张）、在 Pics 和 Docs、Slides、Drive 里用、用订阅登录 AI Studio 只给 Google AI Pro 和 Ultra；各档每天出图数量官方没公布，只为出图升 Ultra 的先在 Pro 上试 | [Google 官方博客](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) · [详细解读](https://openmead.com/guides/nano-banana-3-gemini-plans/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-08 | Anthropic：12 月 8 日起 Free、Pro、Max、Ultra 的 Claude 聊天和 Cowork（含桌面版、手机版）不能再选 Claude Sonnet 4.6，推荐换 Sonnet 5.5；Pro、Max、Ultra 的 Claude Code 12 月 17 日起也去掉 | 套餐价格和限额不变，不用为此换套餐；旧对话不删，但部分对话、任务、定时任务不会自动切换，要手动选 Sonnet 5.5，Claude Code 用 `/model` 在 17 日前改；Team、Enterprise 和 API 不受影响 | [Anthropic 帮助中心](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list) · [详细解读](https://openmead.com/guides/claude-sonnet-4-6-leaves-model-selector/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-07 | Anthropic 帮助中心：12 月 7 日及以后购买的 Claude usage credits（原「额外用量」）一般 12 个月后过期，一次性、用量包、自动充值都算；之前买的不过期 | 套餐价格和限额不变；靠买额度续用的 Pro、Max、Ultra 用户按需少量买、别囤，关掉自动充值或设每月上限；额度不退款、删号作废。Max、Ultra 每月送的 API 额度是另一回事，每个账单周期就过期 | [Anthropic 帮助中心](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans) · [详细解读](https://openmead.com/guides/claude-usage-credits-expire/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-05 | 12 月 1 日周额度刷新后，不少 Google AI Ultra 5x、20x 用户反映 Antigravity 里的 Gemini 周额度明显变少（据报道约 40%，谷歌未公开回应）；12 月 5 日 Antigravity 负责人宣布给所有人重置一次 Gemini 额度 | 5 倍、20 倍的官方说法没变，但绝对额度没公布、随时可能调，买 Ultra 按月买、别囤长期；已经是 Ultra 的先用上这次重置，把 AI Credit Overages 设成 Never 防止自动扣 credits | [Varun Mohan 的 X 帖子](https://x.com/_mohansolo/status/2129336314948681895) · [详细解读](https://openmead.com/guides/antigravity-ultra-quota-drop-reset/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-02 | 谷歌把 Gemini 的任务（Tasks，原 Spark）免费开放给 190 个国家和地区的 18 岁以上个人账号，欧洲经济区、英国、瑞士、尼日利亚除外（此前要 Google AI Pro） | 只为任务功能订 Pro 的可以先试免费版；免费版和 AI Plus 最多 10 个定时安排、每天跑一次，要指定时间、一天多次或 50 个定时安排仍要 Pro 或 Ultra；工作和学校账号不能用，国内 Workspace 账号用不了 | [Gemini 官方 X](https://x.com/GeminiApp/status/2128202754875441383) · [详细解读](https://openmead.com/guides/gemini-tasks-free-190-countries/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-02 | ChatGPT 常驻智能体 dots 开始向 18 岁以上的 Plus 用户逐步开放（此前只有 Pro），Plus、Pro 扩展到欧洲经济区、英国和瑞士 | Go 和免费版不在名单，想用 dots 至少要 Plus，不必为它升 Pro；dot 开的 Work、Codex 任务照常扣套餐额度，每日上限是临时调高的，以后可能下调 | [OpenAI 官方公告](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) · [详细解读](https://openmead.com/guides/chatgpt-dots-plus/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
-| 2026-12-01 | OpenAI 在美国逐步上线「在 ChatGPT 设置里直接买礼品卡」（网页版、桌面版），原来只能找 Best Buy 等美国零售商买 | 兑换仍要求人在美国、账号按美元计费；余额只能在网页版付订阅、续费和点数，不能付 App Store、Google Play 订阅和 API。国内用户不符合兑换条件，别为此买礼品卡 | [OpenAI 礼品卡说明](https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards) · [详细解读](https://openmead.com/guides/chatgpt-gift-cards/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 ## 一、开通 ChatGPT Plus 的几种方式
 
 | 方式 | 需要准备 | 价格 | 主要问题 |
