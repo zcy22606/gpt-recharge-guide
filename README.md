@@ -6,18 +6,18 @@
 >
 > **安全提示：** 任何情况下都不要把账号密码、邮箱验证码、API Key 交给第三方。
 
-本文更新于 2026-12-13。觉得有用的话点个 ⭐，有新变化会持续更新。
+本文更新于 2026-12-14。觉得有用的话点个 ⭐，有新变化会持续更新。
 
 ## 最近动态
 
 | 日期 | 变化 | 对订阅和充值的影响 | 来源 |
 | --- | --- | --- | --- |
+| 2026-12-11 | OpenAI：ChatGPT 下线高级语音（Advanced Voice）和标准语音（Standard Voice），设置里不能再选，语音默认改用 GPT-Live；手机 App 里的视频通话和共享屏幕仍走高级语音 | 套餐价格不变，不用改设置，语音打不开就更新 App；语音按滚动 24 小时计：免费版有限、Go 3 小时（Quip 小模型）、Plus 3 小时、Pro 100 15 小时、Pro 200 不限，Pro 500 官方没列；每天语音不超过 3 小时的 Plus 就够 | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001274-chatgpt-voice) · [详细解读](https://openmead.com/guides/chatgpt-voice-gpt-live/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-10 | Anthropic：Claude Duet 结束研究预览、取消候补名单，Pro、Max、Ultra、Team 在 153 个国家可直接用；欧洲经济区、英国、瑞士暂不支持，Team 12 月 17 日默认开启 | 不另收费，能不能用看订阅的账单国家；和 Claude、Claude Code 共用 5 小时和每周额度，晨报、巡检也占每周额度，重度用 Claude Code 的留意撞上限；预览期送的额度重置 12 月 15 日过期 | [Claude 更新日志](https://claude.com/changelog/claude-duet-out-of-research-preview) · [详细解读](https://openmead.com/guides/claude-duet-no-waitlist/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-11 | OpenAI 发布 GPT-6.3 Astra，在 ChatGPT Work 和 Codex 里向 Plus、Pro、Business、Edu、Enterprise 分批推送；Plus、Pro、Business 的 6.3 Astra 用量是 6.2 Astra 的 3 倍，还能分析上传的音频和视频 | 套餐价格不变，同样的额度用 Astra 能干更多活，具体条数官方没公布；Go 和免费版不在名单，想用至少要开 Plus；之前因 Astra 太耗额度想升 Pro 的，先用 6.3 Astra 试一周再决定 | [OpenAI 官方公告](https://openai.com/index/introducing-gpt-6-3-astra/) · [详细解读](https://openmead.com/guides/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-09 | 谷歌开始 30 天试点（到 2027 年 1 月 9 日）：个人 Google AI Ultra 订阅可以在 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 个编程工具里直接登录用 Gemini 4，另给一份每月额度 | 不占 Antigravity、Gemini 应用和 AI Studio 的额度，额度大小官方没公布；AI Pro、Plus、家庭共享成员、Workspace 都不行，不必只为这个试点升 Ultra；数据可能用于训练，只能连官方名单里的工具，账号池、反代仍违规 | [Google 官方博客](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) · [详细解读](https://openmead.com/guides/google-ai-ultra-coding-agents-pilot/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-08 | 谷歌发布图片模型 Nano Banana 3 和 Gemini 出图新界面，18 岁以上 Gemini 用户都能用（免费版也有），额度按订阅区分 | 一次出 10 张图（其他最多 4 张）、在 Pics 和 Docs、Slides、Drive 里用、用订阅登录 AI Studio 只给 Google AI Pro 和 Ultra；各档每天出图数量官方没公布，只为出图升 Ultra 的先在 Pro 上试 | [Google 官方博客](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) · [详细解读](https://openmead.com/guides/nano-banana-3-gemini-plans/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-08 | Anthropic：12 月 8 日起 Free、Pro、Max、Ultra 的 Claude 聊天和 Cowork（含桌面版、手机版）不能再选 Claude Sonnet 4.6，推荐换 Sonnet 5.5；Pro、Max、Ultra 的 Claude Code 12 月 17 日起也去掉 | 套餐价格和限额不变，不用为此换套餐；旧对话不删，但部分对话、任务、定时任务不会自动切换，要手动选 Sonnet 5.5，Claude Code 用 `/model` 在 17 日前改；Team、Enterprise 和 API 不受影响 | [Anthropic 帮助中心](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list) · [详细解读](https://openmead.com/guides/claude-sonnet-4-6-leaves-model-selector/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
-| 2026-12-07 | Anthropic 帮助中心：12 月 7 日及以后购买的 Claude usage credits（原「额外用量」）一般 12 个月后过期，一次性、用量包、自动充值都算；之前买的不过期 | 套餐价格和限额不变；靠买额度续用的 Pro、Max、Ultra 用户按需少量买、别囤，关掉自动充值或设每月上限；额度不退款、删号作废。Max、Ultra 每月送的 API 额度是另一回事，每个账单周期就过期 | [Anthropic 帮助中心](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans) · [详细解读](https://openmead.com/guides/claude-usage-credits-expire/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 ## 一、开通 ChatGPT Plus 的几种方式
 
 | 方式 | 需要准备 | 价格 | 主要问题 |
