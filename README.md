@@ -6,18 +6,18 @@
 >
 > **安全提示：** 任何情况下都不要把账号密码、邮箱验证码、API Key 交给第三方。
 
-本文更新于 2026-12-18。觉得有用的话点个 ⭐，有新变化会持续更新。
+本文更新于 2026-12-19。觉得有用的话点个 ⭐，有新变化会持续更新。
 
 ## 最近动态
 
 | 日期 | 变化 | 对订阅和充值的影响 | 来源 |
 | --- | --- | --- | --- |
+| 2026-12-18 | 谷歌发布 Gemini Helium（Hydrogen 的升级版，更快、更省 token），Gemini 应用所有用户都能用（免费版靠自动选择），成为 Gemini agent 的默认模型；Antigravity 里各档都有，是免费、Plus 和 Pro 试用的默认模型，Hydrogen 也还在 | 只为 Helium 不用买会员；搜索 AI Mode 和部分 Workspace 功能里的 Helium 只给 AI Pro 和 Ultra；各档具体额度官方没公布；真正要付费的是 Neon（AI Pro）和 Carbon（AI Ultra） | [Google 官方博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [详细解读](https://openmead.com/guides/gemini-helium-plans/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-15 | 谷歌：Mac 版 Gemini App 的电脑操作（computer use，让 Gemini 在单独的虚拟显示器里替你操作应用、本地文件和网页）改为免费，美国、印度、日本、韩国 18 岁以上的个人账号可用，仅英语；11 月 19 日上线时只给美国的 AI Plus、Pro、Ultra | 只为电脑操作不用再买会员；会员多的是额度（AI Plus 2 倍、AI Pro 4 倍、Ultra 是 Pro 的 5 或 20 倍），电脑操作各档具体额度官方没公布；中国大陆和香港、欧洲、英国不在名单；先用免费版试，经常撞额度再开 AI Pro | [Gemini 更新日志](https://gemini.google/release-notes/) · [详细解读](https://openmead.com/guides/gemini-mac-computer-use-free/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-14 | 谷歌：Gemini 推出新的 Gemini agent（左侧「Agent」标签，一个持续对话处理日程、邮件和后台跑腿，每天早上发简报），免费开放给美国、加拿大、澳大利亚、韩国 18 岁以上的个人账号，工作和学校账号不行，明年初扩展到更多国家 | 不用买会员就能用，但和「任务」共用 Gemini 的算力额度，档位越高额度越多、主动提醒越频繁，各档具体额度官方没公布；中国大陆和香港不在名单里；先用免费版试，经常撞额度再开 AI Pro | [Gemini 帮助中心](https://support.google.com/gemini/answer/19051148?hl=en) · [详细解读](https://openmead.com/guides/gemini-agent-free-us-canada-australia-korea/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-14 | OpenAI：ChatGPT 去掉单独的 Chat 和 Work 标签，合并成一个对话界面，开始向 Plus、Pro、Business 推送（手机、网页、桌面）；各套餐能用的模型不变 | 套餐价格不变；ChatGPT 和 Codex 共用一份额度，高推理聊天、语音、出图都从里面扣，Plus 还有 5 小时和每周两道限额，各档额度大小官方没公布；Instant 文字聊天不限量、额度用完也能用；先在「设置 → 用量」看一周用量，偶尔不够买点数，天天不够再升 Pro | [OpenAI 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [详细解读](https://openmead.com/guides/chatgpt-chat-work-unified-rollout/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-14 | OpenAI：Mac 版 ChatGPT 推出 Skydive，说话或打字就能让 ChatGPT 看屏幕、点鼠标、打字帮你操作电脑；逐步推给欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium，Windows 版还没出 | Plus、Go、免费版用不了，想用只能开 Pro；不另收费，和 ChatGPT、Codex 共用额度，后台收听也算；全部额度只跑 Skydive 每周约 Pro 100 5 小时、Pro 200 10 小时、Pro 500 25 小时，偶尔试试 Pro 100 就够 | [OpenAI 官方公告](https://openai.com/index/meet-skydive/) · [详细解读](https://openmead.com/guides/chatgpt-skydive-mac-pro/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-11 | OpenAI：ChatGPT 下线高级语音（Advanced Voice）和标准语音（Standard Voice），设置里不能再选，语音默认改用 GPT-Live；手机 App 里的视频通话和共享屏幕仍走高级语音 | 套餐价格不变，不用改设置，语音打不开就更新 App；语音按滚动 24 小时计：免费版有限、Go 3 小时（Quip 小模型）、Plus 3 小时、Pro 100 15 小时、Pro 200 不限，Pro 500 官方没列；每天语音不超过 3 小时的 Plus 就够 | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001274-chatgpt-voice) · [详细解读](https://openmead.com/guides/chatgpt-voice-gpt-live/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
-| 2026-12-11 | OpenAI 发布 GPT-6.3 Astra，在 ChatGPT Work 和 Codex 里向 Plus、Pro、Business、Edu、Enterprise 分批推送；Plus、Pro、Business 的 6.3 Astra 用量是 6.2 Astra 的 3 倍，还能分析上传的音频和视频 | 套餐价格不变，同样的额度用 Astra 能干更多活，具体条数官方没公布；Go 和免费版不在名单，想用至少要开 Plus；之前因 Astra 太耗额度想升 Pro 的，先用 6.3 Astra 试一周再决定 | [OpenAI 官方公告](https://openai.com/index/introducing-gpt-6-3-astra/) · [详细解读](https://openmead.com/guides/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 
 ## 一、开通 ChatGPT Plus 的几种方式
 
