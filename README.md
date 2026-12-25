@@ -6,18 +6,18 @@
 >
 > **安全提示：** 任何情况下都不要把账号密码、邮箱验证码、API Key 交给第三方。
 
-本文更新于 2026-12-24。觉得有用的话点个 ⭐，有新变化会持续更新。
+本文更新于 2026-12-25。觉得有用的话点个 ⭐，有新变化会持续更新。
 
 ## 最近动态
 
 | 日期 | 变化 | 对订阅和充值的影响 | 来源 |
 | --- | --- | --- | --- |
+| 2026-12-23 | OpenAI：ChatGPT 和 Codex 上线声音生成，用文字生成并叠加音效、环境声、纯音乐和旁白，所有付费套餐（从 Go 起）在网页和桌面可用，免费版和 API 没有；ChatGPT 里要用 Work 并开高推理 | 不能做带歌词的歌、演唱、模仿艺人风格、克隆声音，也不能上传音频来改；会占 ChatGPT 和 Codex 共享额度，每段扣多少官方没公布；想让声音按画面卡点要配 GPT-6.3 Astra，得 Plus 及以上，Go 的 Work 有限 | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) · [详细解读](https://openmead.com/guides/chatgpt-codex-sound-generation/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-21 | Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，所有付费套餐都能用，免费版默认模型改成 Sonnet 5.6；Pro、Max、Ultra、Team 的 Claude Code 默认模型换成 Opus 5.6（要 v2.1.354 以上），Enterprise 仍默认 Opus 5.5；API 价格不变，Opus 5.5、Sonnet 5.5 还在 | 套餐价格和 5 小时、每周限额没公布变化，不用为新模型换档，Pro 就能用 Opus 5.6 和 Claude Code；Sonnet 5.6 在 Claude Code 默认设置下大约多耗 10%，可调低强度；敏感请求会自动转到旧模型；想留在旧版用 `/model claude-opus-5-5` | [Anthropic 官方公告](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) · [详细解读](https://openmead.com/guides/claude-opus-5-6-sonnet-5-6/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-21 | Anthropic：Claude 节日用量活动，12 月 21 日到 2027 年 1 月 3 日（太平洋时间）Pro、Max、Ultra、Team 在 Claude 和 Claude Code 里的用量只按一半计入 5 小时和每周限额，不用报名，App Store、Google Play 订阅也算；12 月 21 日前开始的套餐另送一次额度重置 | 同样的额度能多用一倍，重度用 Claude Code 的可以把大任务排在这两周；额度重置要在 12 月 24 日 23:59（太平洋时间）前到「设置 → 用量」手动用，降级后不能用；Pro 用 Fable 仍扣 usage credits、不打折；免费版、API、usage credits 不在活动里 | [Anthropic 帮助中心](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) · [详细解读](https://openmead.com/guides/claude-holiday-2x-usage/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-18 | OpenAI：ChatGPT 语音升级到 GPT-Live-1.2，Plus、Pro 在 iOS、Android App 里能开实时视频和共享屏幕（网页、桌面版不行），免费版和 Go 只有语音；新增 15 种声音 | 想用视频至少要 Plus，开视频不会多扣额度；语音帮助页不再写 Plus 3 小时、Pro 100 15 小时、Pro 200 不限，Pro 的语音改占 ChatGPT 和 Codex 共享的每周额度，Plus 逐步改成占 5 小时和每周额度，Go 仍是每 24 小时 3 小时；语音和 Codex 都用得重的要留意额度 | [OpenAI 官方公告](https://openai.com/index/introducing-gpt-live-1-2/) · [详细解读](https://openmead.com/guides/chatgpt-gpt-live-1-2-video/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-18 | OpenAI：Skydive（让 ChatGPT 看屏幕、点鼠标、打字帮你操作电脑）上线 Windows 版 ChatGPT 桌面 App；同时开节日试用，Plus（欧洲经济区、英国、瑞士除外）和 Business Standard 在 Mac、Windows 上每周最多免费用 60 分钟，到 2027 年 1 月 2 日太平洋时间上午 10 点结束 | 试用不占 Codex 额度，从第一次用起每 7 天重置，到期剩余作废；Go、免费版不在名单；长期用仍要 Pro（每周参考 Pro 100 约 5 小时），已有 Plus 的先试再决定升不升，不建议只为这一小时开 Plus | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001753-skydive-holiday-promo) · [详细解读](https://openmead.com/guides/chatgpt-skydive-windows-plus-trial/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-18 | 谷歌发布 Gemini Helium（Hydrogen 的升级版，更快、更省 token），Gemini 应用所有用户都能用（免费版靠自动选择），成为 Gemini agent 的默认模型；Antigravity 里各档都有，是免费、Plus 和 Pro 试用的默认模型，Hydrogen 也还在 | 只为 Helium 不用买会员；搜索 AI Mode 和部分 Workspace 功能里的 Helium 只给 AI Pro 和 Ultra；各档具体额度官方没公布；真正要付费的是 Neon（AI Pro）和 Carbon（AI Ultra） | [Google 官方博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [详细解读](https://openmead.com/guides/gemini-helium-plans/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
-| 2026-12-15 | 谷歌：Mac 版 Gemini App 的电脑操作（computer use，让 Gemini 在单独的虚拟显示器里替你操作应用、本地文件和网页）改为免费，美国、印度、日本、韩国 18 岁以上的个人账号可用，仅英语；11 月 19 日上线时只给美国的 AI Plus、Pro、Ultra | 只为电脑操作不用再买会员；会员多的是额度（AI Plus 2 倍、AI Pro 4 倍、Ultra 是 Pro 的 5 或 20 倍），电脑操作各档具体额度官方没公布；中国大陆和香港、欧洲、英国不在名单；先用免费版试，经常撞额度再开 AI Pro | [Gemini 更新日志](https://gemini.google/release-notes/) · [详细解读](https://openmead.com/guides/gemini-mac-computer-use-free/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 
 ## 一、开通 ChatGPT Plus 的几种方式
 
