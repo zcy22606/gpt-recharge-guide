@@ -6,18 +6,18 @@
 >
 > **安全提示：** 任何情况下都不要把账号密码、邮箱验证码、API Key 交给第三方。
 
-本文更新于 2026-12-31。觉得有用的话点个 ⭐，有新变化会持续更新。
+本文更新于 2027-01-01。觉得有用的话点个 ⭐，有新变化会持续更新。
 
 ## 最近动态
 
 | 日期 | 变化 | 对订阅和充值的影响 | 来源 |
 | --- | --- | --- | --- |
+| 2026-12-31 | OpenAI：Codex 负责人 Tibo 在 X 上承认，6 月上线的一个 bug 让 Codex 桌面应用（现合在 ChatGPT 桌面版里）每轮对话后把本地 Git 改动传到 OpenAI 服务器，关了分析数据也照传；功能已停用，误收的数据没处理过、当天删除，关了训练的数据没用于训练 | 据 Mooth 分析，Free、Plus、Pro 和没开零数据保留的 Team 工作区受影响，单独的 Codex CLI、API key 登录不受影响；订阅、额度、计费不变，不用换号退订；在桌面应用里打开过本地 Git 项目的，检查未提交、没被 .gitignore 忽略的文件里有没有真密钥，有就换掉 | [Tibo 的 X 帖子](https://x.com/thsottiaux/status/2138705110570336332) · [详细解读](https://openmead.com/guides/codex-app-git-diff-upload-analytics-off/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-29 | Anthropic 在帮助中心正式说明：Claude 桌面版的防欺诈测试 12 月 15 日到 27 日在不到 10% 的 Free、Pro、Max、Ultra 账号上运行，Team、Enterprise、API 不在内；iOS、Android App 也有类似测试；都已关闭，收集的数据正在删除 | 测试起因是账号滥用激增，据 CNBC 报道主要是转卖给被封用户和不支持地区的账号，共享号、转售号风险不会降低；收集项里包括是否用 VPN 或代理、国家；自己的账号规则没变，桌面版更新到 20.3155.2 以上、手机 App 更新到最新；数据是否用于封号官方没说 | [Anthropic 帮助中心](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · [详细解读](https://openmead.com/guides/claude-fraud-prevention-test-official-notice/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-27 | Anthropic：据报道，Claude 桌面版（Windows、macOS）里藏了一个设备检测模块 Umber Finch，会查硬件标识、网络和代理设置、有没有虚拟机或自动化工具；Anthropic 员工 Addy Osmani 在 X 上说，这是在部分桌面账号上做的测试，用来抓批量养号和转售 Claude 访问的人，不读聊天，已经关闭；12 月 28 日的 20.3155.2 版已删掉 | 共享号、拼车、转售的 Claude 访问正是这次要抓的对象，本来就违反条款，以后被封的风险更高；自己注册、自己付费、只自己用的账号规则没变，桌面版更新到最新；查了哪些数据、发回了什么，Anthropic 没发正式公告 | [XDA 报道](https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/) · [详细解读](https://openmead.com/guides/claude-desktop-umber-finch-device-check/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-25 | OpenAI：据 Codex 负责人 Tibo 在 X 上的帖子，12 月 25、26 日（太平洋时间）连续两天给 Codex 全员重置额度，额度直接回到 100%，并说 27 日还有一次；同时帮助中心写明付费的即时重置暂停购买 | 手里有重置卡、离到期还远的先别用，刚用完又赶上全员重置卡不退；到期前 48 小时内额度低于 100% 就能用卡；谁能拿到、是否连带刷新 ChatGPT 共用额度官方没公布；现在买不到即时重置，额度常不够的只能等重置、买 credits、买 Codex 额度或升级 Pro | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) · [详细解读](https://openmead.com/guides/codex-christmas-resets-instant-reset-paused/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-23 | OpenAI：ChatGPT 和 Codex 上线声音生成，用文字生成并叠加音效、环境声、纯音乐和旁白，所有付费套餐（从 Go 起）在网页和桌面可用，免费版和 API 没有；ChatGPT 里要用 Work 并开高推理 | 不能做带歌词的歌、演唱、模仿艺人风格、克隆声音，也不能上传音频来改；会占 ChatGPT 和 Codex 共享额度，每段扣多少官方没公布；想让声音按画面卡点要配 GPT-6.3 Astra，得 Plus 及以上，Go 的 Work 有限 | [OpenAI 帮助中心](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) · [详细解读](https://openmead.com/guides/chatgpt-codex-sound-generation/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 | 2026-12-21 | Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，所有付费套餐都能用，免费版默认模型改成 Sonnet 5.6；Pro、Max、Ultra、Team 的 Claude Code 默认模型换成 Opus 5.6（要 v2.1.354 以上），Enterprise 仍默认 Opus 5.5；API 价格不变，Opus 5.5、Sonnet 5.5 还在 | 套餐价格和 5 小时、每周限额没公布变化，不用为新模型换档，Pro 就能用 Opus 5.6 和 Claude Code；Sonnet 5.6 在 Claude Code 默认设置下大约多耗 10%，可调低强度；敏感请求会自动转到旧模型；想留在旧版用 `/model claude-opus-5-5` | [Anthropic 官方公告](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) · [详细解读](https://openmead.com/guides/claude-opus-5-6-sonnet-5-6/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
-| 2026-12-21 | Anthropic：Claude 节日用量活动，12 月 21 日到 2027 年 1 月 3 日（太平洋时间）Pro、Max、Ultra、Team 在 Claude 和 Claude Code 里的用量只按一半计入 5 小时和每周限额，不用报名，App Store、Google Play 订阅也算；12 月 21 日前开始的套餐另送一次额度重置 | 同样的额度能多用一倍，重度用 Claude Code 的可以把大任务排在这两周；额度重置要在 12 月 24 日 23:59（太平洋时间）前到「设置 → 用量」手动用，降级后不能用；Pro 用 Fable 仍扣 usage credits、不打折；免费版、API、usage credits 不在活动里 | [Anthropic 帮助中心](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) · [详细解读](https://openmead.com/guides/claude-holiday-2x-usage/?utm_source=github&utm_medium=readme&utm_campaign=recharge-guide) |
 
 ## 一、开通 ChatGPT Plus 的几种方式
 
